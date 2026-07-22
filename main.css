@@ -3,4 +3,6 @@
 
 @theme {
   --font-press-start-2p: "Press Start 2P", sans-serif;
+
+  --breakpoint-3xl: 90rem;
 }
