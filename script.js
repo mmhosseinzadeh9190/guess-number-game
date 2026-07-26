@@ -16,11 +16,14 @@ document.querySelector("#check").addEventListener("click", function () {
 
   if (!guess) {
     displayMessage("No Number!");
-  } else if (guess === secretNumber) {
+    return;
+  }
+
+  if (guess === secretNumber) {
     displayMessage("Correct Number!");
     document.querySelector("#number").textContent = secretNumber;
 
-    // document.querySelector("body").style.backgroundColor = "#65a30d";
+    // document.querySelector("body").style.backgroundColor = "#5ea500";
     // document.querySelector("#number").style.width = "320px";
 
     document.querySelector("body").classList.remove("bg-neutral-800");
@@ -32,7 +35,9 @@ document.querySelector("#check").addEventListener("click", function () {
       highScore = score;
       document.querySelector("#highScore").textContent = highScore;
     }
-  } else if (guess !== secretNumber) {
+  }
+
+  if (guess !== secretNumber) {
     displayMessage(guess > secretNumber ? "Too high!" : "Too low!");
     score--;
     document.querySelector("#score").textContent = score;
@@ -41,7 +46,7 @@ document.querySelector("#check").addEventListener("click", function () {
     }
   }
 
-  // else if (guess > secretNumber) {
+  // if (guess > secretNumber) {
   //   if (score > 1) {
   //     document.querySelector("#message").textContent = "Too high!";
   //     score--;
@@ -50,7 +55,9 @@ document.querySelector("#check").addEventListener("click", function () {
   //     document.querySelector("#message").textContent = "You lost the game!";
   //     document.querySelector("#score").textContent = 0;
   //   }
-  // } else if (guess < secretNumber) {
+  // }
+
+  // if (guess < secretNumber) {
   //   if (score > 1) {
   //     document.querySelector("#message").textContent = "Too low!";
   //     score--;

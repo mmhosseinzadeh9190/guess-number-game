@@ -1,7 +1,7 @@
 {
   "name": "guess-number-game",
   "version": "1.0.0",
-  "description": "",
+  "description": "A guess number game built with HTML, Tailwind CSS, and JavaScript",
   "homepage": "https://github.com/mmhosseinzadeh9190/guess-number-game#readme",
   "bugs": {
     "url": "https://github.com/mmhosseinzadeh9190/guess-number-game/issues"
@@ -13,15 +13,13 @@
   "license": "MIT",
   "author": "Mohammad Mahdi Hosseinzadeh",
   "type": "commonjs",
-  "main": "script.js",
+  "main": "index.html",
   "scripts": {
-    "tw": "npx @tailwindcss/cli -i ./main.css -o ./style.css --watch"
-  },
-  "dependencies": {
-    "@tailwindcss/cli": "^4.1.18",
-    "tailwindcss": "^4.1.18"
+    "watch:tw": "npx @tailwindcss/cli -i ./main.css -o ./style.css --watch"
   },
   "devDependencies": {
+    "@tailwindcss/cli": "^4.1.18",
+    "tailwindcss": "^4.1.18",
     "prettier": "^3.7.4",
     "prettier-plugin-tailwindcss": "^0.7.2"
   }
