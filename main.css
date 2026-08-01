@@ -6,3 +6,9 @@
 
   --breakpoint-3xl: 90rem;
 }
+
+@layer base {
+  *::selection {
+    @apply bg-lime-600 text-neutral-50;
+  }
+}
