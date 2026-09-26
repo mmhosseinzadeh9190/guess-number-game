@@ -2,18 +2,17 @@
   "name": "guess-number-game",
   "version": "1.0.0",
   "description": "A guess number game built with HTML, Tailwind CSS, and JavaScript",
-  "homepage": "https://github.com/mmhosseinzadeh9190/guess-number-game#readme",
-  "bugs": {
-    "url": "https://github.com/mmhosseinzadeh9190/guess-number-game/issues"
-  },
+  "homepage": "https://github.com/mmhz23/guess-number-game#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/mmhosseinzadeh9190/guess-number-game.git"
+    "url": "git+https://github.com/mmhz23/guess-number-game.git"
   },
-  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/mmhz23/guess-number-game/issues"
+  },
+  "license": "UNLICENSED",
   "author": "Mohammad Mahdi Hosseinzadeh",
   "type": "commonjs",
-  "main": "index.html",
   "scripts": {
     "watch:tw": "npx @tailwindcss/cli -i ./main.css -o ./style.css --watch"
   },
