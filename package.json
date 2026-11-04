@@ -1,7 +1,7 @@
 {
   "name": "guess-number-game",
   "version": "1.0.0",
-  "description": "A guess number game built with HTML, Tailwind CSS, and JavaScript",
+  "description": "A guess number game built with HTML, Tailwind CSS, and JavaScript.",
   "homepage": "https://github.com/mmhz23/guess-number-game#readme",
   "repository": {
     "type": "git",
